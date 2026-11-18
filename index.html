@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgainWard Studio | 이어하기 스튜디오</title>
+  <meta name="description" content="AgainWard Studio (이어하기 스튜디오) — Mobile &amp; Online Game Development Studio in Seoul, South Korea." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-light: #263349;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 32px;
+      margin-bottom: 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    @media (min-width: 700px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+
+    .info-section h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px 20px;
+      font-size: 0.94rem;
+    }
+
+    @media (min-width: 640px) {
+      dl {
+        grid-template-columns: 210px 1fr;
+      }
+    }
+
+    dt {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    dd {
+      color: var(--text);
+      word-break: keep-all;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Game Development Studio</span>
+      <h1>AgainWard Studio</h1>
+      <p class="subtitle">이어하기 스튜디오 &mdash; Mobile &amp; Online Game Software Development</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>About Us</h2>
+        <p>
+          AgainWard Studio is an independent game development studio based in Seoul, South Korea.
+          We design and publish mobile and online games crafted for players worldwide.
+        </p>
+        <p>
+          이어하기 스튜디오는 대한민국 서울에 기반을 둔 게임 소프트웨어 개발 및 서비스 스튜디오입니다.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Contact &amp; Support</h2>
+        <p>For business inquiries, partnership, or player support, please reach out to us via email.</p>
+        <ul class="contact-list">
+          <li><strong>General / Business:</strong> <a href="mailto:contact@againwardstudio.com">contact@againwardstudio.com</a></li>
+          <li><strong>Player Support:</strong> <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a></li>
+          <li><strong>Website:</strong> <a href="https://againwardstudio.com">https://againwardstudio.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="info-section">
+      <h2>Business Information / 사업자 정보</h2>
+      <dl>
+        <dt>Company Name (상호)</dt>
+        <dd>AgainWard Studio (이어하기 스튜디오)</dd>
+
+        <dt>Representative (대표자)</dt>
+        <dd>Hyoki Kim (김효기)</dd>
+
+        <dt>Business Type (업종)</dt>
+        <dd>Mobile &amp; Online Game Software Publishing / 모바일 및 온라인 게임 소프트웨어 개발 및 공급업</dd>
+
+        <dt>Business Reg. No. (사업자등록번호)</dt>
+        <dd>206-39-62429</dd>
+
+        <dt>Game Production Reg. (게임제작업 등록번호)</dt>
+        <dd>제 24108-2026-23 호</dd>
+
+        <dt>Address (English)</dt>
+        <dd>B36-ga-6-ho, 207 Gurojungang-ro, Guro-gu, Seoul, 08216, Republic of Korea</dd>
+
+        <dt>주소 (국문)</dt>
+        <dd>서울특별시 구로구 구로중앙로 207, B1층 B36-가6호(구로동, 오퍼스1)</dd>
+      </dl>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 AgainWard Studio. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy (개인정보처리방침)</a>
+        <a href="mailto:contact@againwardstudio.com">Contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
