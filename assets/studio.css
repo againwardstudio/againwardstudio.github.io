@@ -5,3 +5,4 @@
 @media(max-width:355px){nav{gap:9px}.word{font-size:18px}.sig{width:26px}.lead{padding-inline:18px}}
 .hero h1 a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}.cover a{display:grid;justify-items:inherit;width:100%}.back-row{padding:6px 0 18px}.info .card{border-top:3px solid var(--teal);padding-top:16px}.summary a{font-weight:650;text-decoration:underline;text-underline-offset:3px}
 .faq{padding-top:0}.faq details{border-bottom:1px solid var(--rule);padding:15px 0}.faq summary{cursor:pointer;font-weight:700}.faq details p{margin-top:8px;max-width:760px;color:var(--muted);font-size:15px}.faq a{font-weight:650;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.business dd a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
