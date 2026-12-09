@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f6f4ed">
+<meta name="theme-color" content="#f8f8f5">
 <link rel="stylesheet" href="../assets/studio.css">
 <title>통통연금술 | 이어하기 스튜디오</title>
 <meta name="description" content="구슬을 튕겨 적을 부수고, 연성을 골라 강해지는 벽돌깨기 로그라이트 통통연금술. Google Play에서 만나 보세요.">
@@ -16,107 +16,150 @@
 <meta property="og:url" content="https://againwardstudio.com/tongtong/">
 <meta property="og:image" content="https://againwardstudio.com/assets/alchemy.webp">
 </head>
-<body>
-<a class="skip" href="#main">본문으로</a>
-<header>
+<body data-page="tt">
+<a class="skip" href="#main" data-i18n="skip">본문으로</a>
+
+<header class="site-header">
   <div class="bar wrap">
-    <a class="brand" aria-label="이어하기 스튜디오 홈" href="../index.html"><span class="sig" aria-hidden="true"><i></i><i></i></span><span class="word">AgainWard<small>STUDIO</small></span></a>
-    <nav aria-label="주요 메뉴"><a href="../index.html#games">게임</a><a href="../index.html#studio">스튜디오</a><a href="../index.html#contact">문의</a></nav>
+    <a class="brand" href="../index.html" aria-label="이어하기 스튜디오 홈" data-i18n-aria="brand.aria">
+      <span class="brand-mark" aria-hidden="true"><span class="sig"><i></i><i></i></span></span>
+      <span class="word">
+        <strong>AgainWard</strong>
+        <small data-i18n="brand.sub">이어하기 스튜디오</small>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="main-nav" aria-label="주요 메뉴" data-i18n-aria="nav.aria">
+        <a class="active" href="../index.html#games" data-i18n="nav.games">게임</a>
+        <a href="../index.html#studio" data-i18n="nav.studio">스튜디오</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">문의</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="언어 선택" data-i18n-aria="lang.aria">
+        <button type="button" data-set-lang="ko" aria-pressed="true" lang="ko">한국어</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+    </div>
   </div>
 </header>
+
 <main id="main">
   <div class="wrap">
-    <p class="back-row"><a class="back" href="../index.html#games">← 게임 목록</a></p>
+    <p class="back-row"><a class="back" href="../index.html#games" data-i18n="back.games">← 게임 목록</a></p>
 
-    <section class="hero" aria-labelledby="game">
-      <div class="lead">
-        <p class="kicker"><span class="dash"></span> GAME</p>
-        <p class="status">아케이드 · 전체이용가</p>
-        <h1 id="game">통통연금술</h1>
-        <p class="hook">작은 공방의 커다란 모험</p>
-        <p class="pitch">구슬을 튕겨 적을 부수고, 연성을 골라 강해지는 벽돌깨기 로그라이트</p>
-        <p class="btns"><a class="button" href="https://play.google.com/store/apps/details?id=com.againward.tongtong" target="_blank" rel="noopener"><span>Google Play에서 받기</span><span aria-hidden="true">→</span></a></p>
+    <section class="game-hero" aria-labelledby="game">
+      <div class="game-hero-copy">
+        <span class="badge badge-live" data-i18n="tt.badge">Google Play 출시</span>
+        <p class="status-line" data-i18n="tt.status">아케이드 · 전체이용가</p>
+        <h1 id="game" data-i18n="tt.name">통통연금술</h1>
+        <p class="hook" data-i18n="tt.hook">작은 공방의 커다란 모험</p>
+        <p class="pitch" data-i18n="tt.pitch">구슬을 튕겨 적을 부수고, 연성을 골라 강해지는 벽돌깨기 로그라이트</p>
+        <div class="btns">
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.tongtong" target="_blank" rel="noopener">
+            <span data-i18n="tt.cta">Google Play에서 받기</span><span aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
-      <div class="cover"><img src="../assets/alchemy.webp" width="519" height="500" alt="통통연금술의 꼬마 연금술사"></div>
-    </section>
-
-    <section class="library" aria-labelledby="about-game">
-      <div class="section-title"><h2 id="about-game">게임 소개</h2><span lang="en">ABOUT THE GAME</span></div>
-      <p class="summary lead-text">꼬마 연금술사의 작은 공방에 몬스터가 몰려옵니다. 구슬을 쏘아 벽에 튕기고, 한 줄씩 내려오는 적을 선에 닿기 전에 부수세요. 한국어, English, 日本語, 简体中文, 繁體中文을 지원합니다.</p>
-      <div class="grid info">
-        <article class="card">
-          <h3>한 손으로 끝나는 조작</h3>
-          <p class="summary">화면을 끌어 방향을 잡고 손을 떼면 구슬이 줄지어 날아갑니다. 벽에 한 번 튕긴 뒤의 길까지 조준선이 보여 줍니다.</p>
-        </article>
-        <article class="card">
-          <h3>판마다 달라지는 조합</h3>
-          <p class="summary">화염, 관통, 분신, 폭발, 연쇄, 독, 빙결 등 15가지 연성 가운데 세 가지를 골라 레벨을 올립니다.</p>
-        </article>
-        <article class="card">
-          <h3>다섯 지역과 무한 모드</h3>
-          <p class="summary">지역마다 고유한 적과 규칙, 패턴이 다른 보스 20종이 기다립니다. 지역을 돌파하면 무한 모드가 열립니다.</p>
-        </article>
+      <div class="game-hero-media contain-art">
+        <img src="../assets/alchemy.webp" width="519" height="500" alt="통통연금술의 꼬마 연금술사" data-i18n-alt="home.tt.alt">
       </div>
     </section>
 
-    <section class="library" aria-labelledby="info">
-      <div class="section-title"><h2 id="info">알아 두세요</h2><span lang="en">GOOD TO KNOW</span></div>
-      <div class="grid info">
-        <article class="card">
-          <h3>계정 없이 바로 시작</h3>
-          <p class="summary">회원가입이나 로그인이 없습니다. 게임 진행 기록은 기기 안에 저장되며 개발자에게 전송되지 않습니다.</p>
+    <section class="detail-section" aria-labelledby="about-game">
+      <div class="section-head">
+        <h2 id="about-game" data-i18n="tt.about.title">게임 소개</h2>
+        <span lang="en">ABOUT THE GAME</span>
+      </div>
+      <p class="lead-text" data-i18n="tt.about.lead">꼬마 연금술사의 작은 공방에 몬스터가 몰려옵니다. 구슬을 쏘아 벽에 튕기고, 한 줄씩 내려오는 적을 선에 닿기 전에 부수세요. 한국어, English, 日本語, 简体中文, 繁體中文을 지원합니다.</p>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3 data-i18n="tt.feat1.title">한 손으로 끝나는 조작</h3>
+          <p data-i18n="tt.feat1.desc">화면을 끌어 방향을 잡고 손을 떼면 구슬이 줄지어 날아갑니다. 벽에 한 번 튕긴 뒤의 길까지 조준선이 보여 줍니다.</p>
         </article>
-        <article class="card">
-          <h3>광고는 누를 때만</h3>
-          <p class="summary">보상형 광고는 이용자가 버튼을 눌렀을 때만 보여 드립니다.</p>
+        <article class="info-card">
+          <h3 data-i18n="tt.feat2.title">판마다 달라지는 조합</h3>
+          <p data-i18n="tt.feat2.desc">화염, 관통, 분신, 폭발, 연쇄, 독, 빙결 등 15가지 연성 가운데 세 가지를 골라 레벨을 올립니다.</p>
         </article>
-        <article class="card">
-          <h3>문의와 개인정보</h3>
-          <p class="summary">문의는 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요. 자세한 내용은 <a href="privacy/">통통연금술 개인정보처리방침</a>에서 볼 수 있습니다.</p>
+        <article class="info-card">
+          <h3 data-i18n="tt.feat3.title">다섯 지역과 무한 모드</h3>
+          <p data-i18n="tt.feat3.desc">지역마다 고유한 적과 규칙, 패턴이 다른 보스 20종이 기다립니다. 지역을 돌파하면 무한 모드가 열립니다.</p>
         </article>
       </div>
     </section>
 
-    <section class="library faq" id="faq" aria-labelledby="faq-title">
-      <div class="section-title"><h2 id="faq-title">자주 묻는 질문</h2><span lang="en">FAQ</span></div>
-      <details>
-        <summary>회원가입이나 로그인이 필요한가요?</summary>
-        <p>아니요. 회원가입과 로그인 없이 이용합니다.</p>
-      </details>
-      <details>
-        <summary>게임 진행 기록은 어디에 저장되나요?</summary>
-        <p>진행, 재화, 설정, 구매 여부는 기기 안의 게임 저장 파일에 기록됩니다. 개발자에게 전송되지 않기 때문에 개발자가 저장 기록을 확인하거나 대신 복구해 드릴 수 없습니다.</p>
-      </details>
-      <details>
-        <summary>앱을 다시 설치하거나 휴대폰을 바꾸면 진행 기록이 남나요?</summary>
-        <p>앱을 삭제하거나 앱 데이터를 지우면 기기의 저장 파일도 함께 삭제됩니다. 기기의 Android 백업(Google 계정 백업)이 켜져 있으면 앱을 다시 설치하거나 새 기기로 옮길 때 진행을 되살릴 수 있습니다. 삭제하거나 옮기기 전에 백업 설정을 확인해 주세요.</p>
-      </details>
-      <details>
-        <summary>광고는 언제 나오나요?</summary>
-        <p>이용자가 버튼을 눌렀을 때만 보는 보상형 광고(Google AdMob)입니다.</p>
-      </details>
-      <details>
-        <summary>광고를 봤는데 보상을 받지 못했어요.</summary>
-        <p>인터넷 연결을 확인해 주세요. 문제가 계속되면 발생한 날짜와 시간, 기기 모델, Android 버전, 게임 버전을 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요.</p>
-      </details>
-      <details>
-        <summary>황금 인장을 구매했는데 적용되지 않아요.</summary>
-        <p>구매에 사용한 Google 계정으로 Google Play에 로그인했는지 확인하고, 인터넷에 연결한 상태에서 게임을 다시 실행해 주세요. 그래도 적용되지 않으면 Google Play 주문번호(GPA.로 시작)를 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요. 카드 번호 같은 결제 정보는 보내지 마세요.</p>
-      </details>
-      <details>
-        <summary>오류를 발견했어요. 어떻게 알려 드리면 되나요?</summary>
-        <p>기기 모델, Android 버전, 게임 버전, 오류가 생기기까지의 과정을 화면 캡처와 함께 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요.</p>
-      </details>
-      <details>
-        <summary>개인정보는 어떻게 처리되나요?</summary>
-        <p><a href="privacy/">통통연금술 개인정보처리방침</a>에서 자세히 볼 수 있습니다.</p>
-      </details>
+    <section class="detail-section" aria-labelledby="info">
+      <div class="section-head">
+        <h2 id="info" data-i18n="tt.info.title">알아 두세요</h2>
+        <span lang="en">GOOD TO KNOW</span>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3 data-i18n="tt.info1.title">계정 없이 바로 시작</h3>
+          <p data-i18n="tt.info1.desc">회원가입이나 로그인이 없습니다. 게임 진행 기록은 기기 안에 저장되며 개발자에게 전송되지 않습니다.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="tt.info2.title">광고는 누를 때만</h3>
+          <p data-i18n="tt.info2.desc">보상형 광고는 이용자가 버튼을 눌렀을 때만 보여 드립니다.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="tt.info3.title">문의와 개인정보</h3>
+          <p data-i18n-html="tt.info3.html">문의는 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요. 자세한 내용은 <a href="privacy/">통통연금술 개인정보처리방침</a>에서 볼 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq-section faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title" data-i18n="tt.faq.title">자주 묻는 질문</h2>
+        <span lang="en">FAQ</span>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary data-i18n="tt.faq1.q">회원가입이나 로그인이 필요한가요?</summary>
+          <p data-i18n="tt.faq1.a">아니요. 회원가입과 로그인 없이 이용합니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq2.q">게임 진행 기록은 어디에 저장되나요?</summary>
+          <p data-i18n="tt.faq2.a">진행, 재화, 설정, 구매 여부는 기기 안의 게임 저장 파일에 기록됩니다. 개발자에게 전송되지 않기 때문에 개발자가 저장 기록을 확인하거나 대신 복구해 드릴 수 없습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq3.q">앱을 다시 설치하거나 휴대폰을 바꾸면 진행 기록이 남나요?</summary>
+          <p data-i18n="tt.faq3.a">앱을 삭제하거나 앱 데이터를 지우면 기기의 저장 파일도 함께 삭제됩니다. 기기의 Android 백업(Google 계정 백업)이 켜져 있으면 앱을 다시 설치하거나 새 기기로 옮길 때 진행을 되살릴 수 있습니다. 삭제하거나 옮기기 전에 백업 설정을 확인해 주세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq4.q">광고는 언제 나오나요?</summary>
+          <p data-i18n="tt.faq4.a">이용자가 버튼을 눌렀을 때만 보는 보상형 광고(Google AdMob)입니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq5.q">광고를 봤는데 보상을 받지 못했어요.</summary>
+          <p data-i18n-html="tt.faq5.html">인터넷 연결을 확인해 주세요. 문제가 계속되면 발생한 날짜와 시간, 기기 모델, Android 버전, 게임 버전을 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq6.q">황금 인장을 구매했는데 적용되지 않아요.</summary>
+          <p data-i18n-html="tt.faq6.html">구매에 사용한 Google 계정으로 Google Play에 로그인했는지 확인하고, 인터넷에 연결한 상태에서 게임을 다시 실행해 주세요. 그래도 적용되지 않으면 Google Play 주문번호(GPA.로 시작)를 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요. 카드 번호 같은 결제 정보는 보내지 마세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq7.q">오류를 발견했어요. 어떻게 알려 드리면 되나요?</summary>
+          <p data-i18n-html="tt.faq7.html">기기 모델, Android 버전, 게임 버전, 오류가 생기기까지의 과정을 화면 캡처와 함께 <a href="mailto:support@againwardstudio.com">support@againwardstudio.com</a>으로 보내 주세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="tt.faq8.q">개인정보는 어떻게 처리되나요?</summary>
+          <p data-i18n-html="tt.faq8.html"><a href="privacy/">통통연금술 개인정보처리방침</a>에서 자세히 볼 수 있습니다.</p>
+        </details>
+      </div>
     </section>
   </div>
 </main>
-<footer class="wrap">
+
+<footer class="wrap subpage-footer">
   <span>© 2026 AgainWard Studio</span>
-  <span><a href="privacy/">통통연금술 개인정보처리방침</a> · <a href="../privacy.html">스튜디오 개인정보처리방침</a></span>
+  <span>
+    <a href="privacy/" data-href-ko="privacy/" data-href-en="privacy/#en" data-i18n="tt.foot.privacy">통통연금술 개인정보처리방침</a>
+    ·
+    <a href="../privacy.html" data-href-ko="../privacy.html" data-href-en="../privacy.html#english" data-i18n="legal.studio">스튜디오 개인정보처리방침</a>
+  </span>
 </footer>
+
+<script src="../assets/i18n.js"></script>
 </body>
 </html>

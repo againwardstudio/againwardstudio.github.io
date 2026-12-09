@@ -3,79 +3,186 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f6f4ed">
+<meta name="theme-color" content="#f8f8f5">
 <link rel="stylesheet" href="assets/studio.css">
 <title>이어하기 스튜디오 | AgainWard Studio</title>
 <meta name="description" content="서울의 독립 게임 개발사 이어하기 스튜디오. Google Play에 출시한 통통연금술과 출시를 준비 중인 그날의 조각들 시리즈를 만나 보세요.">
+<link rel="canonical" href="https://againwardstudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="이어하기 스튜디오 | AgainWard Studio">
+<meta property="og:title" content="이어하기 스튜디오 | AgainWard Studio">
+<meta property="og:description" content="서울의 독립 게임 개발사 이어하기 스튜디오. 통통연금술과 그날의 조각들 시리즈를 만나 보세요.">
+<meta property="og:url" content="https://againwardstudio.com/">
+<meta property="og:image" content="https://againwardstudio.com/assets/alchemy.webp">
 </head>
-<body>
-<a class="skip" href="#main">본문으로</a>
-<header>
+<body data-page="home">
+<a class="skip" href="#main" data-i18n="skip">본문으로</a>
+
+<header class="site-header">
   <div class="bar wrap">
-    <a class="brand" aria-label="이어하기 스튜디오 홈" href="index.html"><span class="sig" aria-hidden="true"><i></i><i></i></span><span class="word">AgainWard<small>STUDIO</small></span></a>
-    <nav aria-label="주요 메뉴"><a href="index.html#games">게임</a><a href="index.html#studio">스튜디오</a><a href="index.html#contact">문의</a></nav>
-  </div>
-</header>
-<main id="main">
-  <div class="wrap">
-    <section class="hero" aria-labelledby="feature">
-      <div class="lead">
-        <p class="kicker"><span class="dash"></span> FEATURED GAME</p>
-        <p class="status">아케이드 · Google Play 출시</p>
-        <h1 id="feature"><a href="tongtong/">통통연금술</a></h1>
-        <p class="hook">작은 공방의 커다란 모험</p>
-        <p class="pitch btns"><a class="button" href="https://play.google.com/store/apps/details?id=com.againward.tongtong" target="_blank" rel="noopener"><span>Google Play에서 받기</span><span aria-hidden="true">→</span></a><a class="button ghost" href="tongtong/"><span>게임 소개 보기</span><span aria-hidden="true">→</span></a></p>
-      </div>
-      <div class="cover"><a href="tongtong/" tabindex="-1"><img src="assets/alchemy.webp" width="519" height="500" alt="통통연금술의 꼬마 연금술사"></a></div>
-    </section>
+    <a class="brand" href="index.html" aria-label="이어하기 스튜디오 홈" data-i18n-aria="brand.aria">
+      <span class="brand-mark" aria-hidden="true"><span class="sig"><i></i><i></i></span></span>
+      <span class="word">
+        <strong>AgainWard</strong>
+        <small data-i18n="brand.sub">이어하기 스튜디오</small>
+      </span>
+    </a>
 
-    <section class="library" id="games" aria-labelledby="games-title">
-      <div class="section-title"><h2 id="games-title">다음 게임</h2><span lang="en">UPCOMING</span></div>
-      <div class="grid">
-        <article class="card">
-          <img width="720" height="460" loading="lazy" src="assets/grandma.webp" alt="할머니와 아이가 함께 펼쳐 보는 지도">
-          <p class="genre">이야기 퍼즐<span class="tag">출시 준비 중</span></p>
-          <h3>그날의 조각들<br><em>할머니의 이야기</em></h3>
-          <p class="summary">할머니가 어렸을 때, 이 마을은 어떤 모습이었을까요?</p>
-        </article>
-        <article class="card">
-          <a class="card-link" href="moms-album/">
-            <img width="720" height="460" loading="lazy" src="assets/album.webp" alt="빛바랜 사진 속 세 아이">
-            <p class="genre">이야기 퍼즐<span class="tag">출시 준비 중</span></p>
-            <h3>그날의 조각들<br><em>엄마의 사진첩</em></h3>
-            <p class="summary">빛바랜 사진 한 장에 남은 엄마의 어린 시절.</p>
-            <p class="more"><span>게임 소개 보기</span><span aria-hidden="true">→</span></p>
-          </a>
-        </article>
-        <article class="card">
-          <img width="720" height="460" loading="lazy" src="assets/office.webp" alt="햇살이 비치는 사무실의 빈 책상들">
-          <p class="genre">회계 시뮬레이션<span class="tag dev">개발 중</span></p>
-          <h3>대차는 맞추고 퇴근합니다</h3>
-          <p class="summary">오늘도 회계팀의 하루가 시작됩니다.</p>
-        </article>
-      </div>
-    </section>
-  </div>
-
-  <section id="studio" class="studio">
-    <div class="wrap studio-grid">
-      <div>
-        <p class="kicker"><span class="dash"></span> THE STUDIO</p>
-        <h2>이어하기 스튜디오</h2>
-        <p class="bio">서울에서 모바일·온라인 게임을 만드는 독립 개발사입니다. 한 손으로 즐기는 아케이드부터 가족의 기억을 따라가는 퍼즐까지, 다양한 방식으로 플레이어를 만납니다.</p>
-      </div>
-      <div id="contact">
-        <h3>문의</h3>
-        <a href="mailto:contact@againwardstudio.com"><small>사업 · 협업</small>contact@againwardstudio.com</a>
-        <a href="mailto:support@againwardstudio.com"><small>플레이어 지원</small>support@againwardstudio.com</a>
+    <div class="header-controls">
+      <nav class="main-nav" aria-label="주요 메뉴" data-i18n-aria="nav.aria">
+        <a class="active" href="#games" data-i18n="nav.games">게임</a>
+        <a href="#studio" data-i18n="nav.studio">스튜디오</a>
+        <a href="#contact" data-i18n="nav.contact">문의</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="언어 선택" data-i18n-aria="lang.aria">
+        <button type="button" data-set-lang="ko" aria-pressed="true" lang="ko">한국어</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
       </div>
     </div>
-  </section>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="intro-strip" aria-labelledby="studio-headline">
+      <div class="intro-copy">
+        <p class="eyebrow-pill" data-i18n="home.eyebrow">서울 독립 게임 개발사</p>
+        <h1 id="studio-headline" class="intro-title" data-i18n="home.headline">잠깐 멈췄다 다시 이어 하고 싶은 게임을 만듭니다.</h1>
+      </div>
+      <div class="intro-chips" aria-hidden="true">
+        <span class="chip" data-i18n="home.chip.store">Google Play</span>
+        <span class="chip" data-i18n="home.chip.langs">5개 언어 지원</span>
+        <span class="chip" data-i18n="home.chip.nologin">계정 없이 바로 시작</span>
+      </div>
+    </section>
+
+    <section class="bento-section" id="games" aria-label="Games">
+      <div class="bento-grid">
+        <!-- Featured Live Game: TongTong Alchemy -->
+        <article class="bento-card bento-featured" id="feature" aria-labelledby="tt-heading">
+          <div class="featured-inner">
+            <div class="featured-copy">
+              <span class="badge badge-live" data-i18n="home.tt.badge">Google Play 출시</span>
+              <h2 id="tt-heading"><a href="tongtong/" data-i18n="home.tt.title">통통연금술</a></h2>
+              <p class="featured-hook" data-i18n="home.tt.hook">작은 공방의 커다란 모험</p>
+              <p class="featured-desc" data-i18n="home.tt.desc">구슬을 튕겨 적을 부수고, 15가지 연성을 조합해 강해지는 한 손 아케이드 게임.</p>
+              <div class="btns">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.tongtong" target="_blank" rel="noopener">
+                  <span data-i18n="home.tt.ctaPlay">Google Play에서 받기</span><span aria-hidden="true">→</span>
+                </a>
+                <a class="button ghost" href="tongtong/">
+                  <span data-i18n="home.tt.ctaMore">게임 소개 보기</span><span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <div class="featured-art">
+              <a href="tongtong/" tabindex="-1">
+                <img src="assets/alchemy.webp" width="519" height="500" alt="통통연금술의 꼬마 연금술사" data-i18n-alt="home.tt.alt">
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Highlight Upcoming Game: Mom's Photo Album -->
+        <article class="bento-card bento-album interactive">
+          <a class="card-stretch-link" href="moms-album/">
+            <div class="card-media">
+              <img src="assets/album.webp" width="720" height="460" loading="lazy" alt="빛바랜 사진 속 세 아이" data-i18n-alt="home.album.alt">
+              <span class="badge badge-dark" data-i18n="home.album.badge">출시 준비 중</span>
+            </div>
+            <div class="card-body">
+              <p class="card-meta" data-i18n="home.album.genre">이야기 퍼즐</p>
+              <h3>
+                <small data-i18n="home.album.series">그날의 조각들</small>
+                <span data-i18n="home.album.title">엄마의 사진첩</span>
+              </h3>
+              <p class="card-summary" data-i18n="home.album.desc">빛바랜 사진 한 장에 남은 엄마의 어린 시절. 비어 있는 마지막 한 칸의 이야기를 맞춰 보세요.</p>
+              <p class="card-cta"><span data-i18n="home.album.more">게임 소개 보기</span><span aria-hidden="true">→</span></p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Upcoming: Grandma's Story -->
+        <article class="bento-card bento-third">
+          <div class="card-media">
+            <img src="assets/grandma.webp" width="720" height="460" loading="lazy" alt="할머니와 아이가 함께 펼쳐 보는 지도" data-i18n-alt="home.grandma.alt">
+            <span class="badge badge-dark" data-i18n="home.grandma.badge">출시 준비 중</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta" data-i18n="home.grandma.genre">이야기 퍼즐</p>
+            <h3>
+              <small data-i18n="home.grandma.series">그날의 조각들</small>
+              <span data-i18n="home.grandma.title">할머니의 이야기</span>
+            </h3>
+            <p class="card-summary" data-i18n="home.grandma.desc">할머니가 어렸을 때, 이 마을은 어떤 모습이었을까요?</p>
+          </div>
+        </article>
+
+        <!-- In Development: Accounting Sim -->
+        <article class="bento-card bento-third bento-office">
+          <div class="card-media">
+            <img src="assets/office.webp" width="720" height="460" loading="lazy" alt="햇살이 비치는 사무실의 빈 책상들" data-i18n-alt="home.office.alt">
+            <span class="badge badge-dev" data-i18n="home.office.badge">개발 중</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta" data-i18n="home.office.genre">회계 시뮬레이션</p>
+            <h3 data-i18n="home.office.title">대차는 맞추고 퇴근합니다</h3>
+            <p class="card-summary" data-i18n="home.office.desc">오늘도 회계팀의 하루가 시작됩니다.</p>
+          </div>
+        </article>
+
+        <!-- Studio & Contact Bento Card -->
+        <section class="bento-card bento-studio" id="studio" aria-labelledby="studio-heading">
+          <div>
+            <p class="studio-kicker" data-i18n="home.studio.kicker">THE STUDIO</p>
+            <h2 id="studio-heading" data-i18n="home.studio.title">이어하기 스튜디오</h2>
+            <p class="studio-bio" data-i18n="home.studio.bio">서울에서 모바일·온라인 게임을 만드는 독립 개발사입니다. 한 손으로 즐기는 아케이드부터 가족의 기억을 따라가는 퍼즐까지, 다양한 방식으로 플레이어를 만납니다.</p>
+          </div>
+          <div class="contact-stack" id="contact">
+            <a class="contact-pill" href="mailto:contact@againwardstudio.com">
+              <span>
+                <small data-i18n="home.contact.biz">사업 · 협업</small>
+                <strong>contact@againwardstudio.com</strong>
+              </span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="contact-pill" href="mailto:support@againwardstudio.com">
+              <span>
+                <small data-i18n="home.contact.sup">플레이어 지원</small>
+                <strong>support@againwardstudio.com</strong>
+              </span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="values-section" aria-label="Studio Principles">
+      <div class="values-grid">
+        <article class="value-card">
+          <h3 data-i18n="home.val1.title">계정 없이 바로 시작</h3>
+          <p data-i18n="home.val1.desc">복잡한 회원가입이나 강제 로그인 없이 기기에서 곧바로 플레이할 수 있습니다.</p>
+        </article>
+        <article class="value-card">
+          <h3 data-i18n="home.val2.title">플레이어를 존중하는 설계</h3>
+          <p data-i18n="home.val2.desc">강제 전면 광고는 넣지 않습니다. 보상형 광고는 누를 때만 보여 드리고, 이야기 퍼즐에는 광고가 없습니다.</p>
+        </article>
+        <article class="value-card">
+          <h3 data-i18n="home.val3.title">5개 언어 지원</h3>
+          <p data-i18n="home.val3.desc">한국어, English, 日本語, 简体中文, 繁體中文으로 즐길 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+  </div>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="business" id="business">
-      <h2>사업자 정보 <span lang="en">Business information</span></h2>
+      <div class="business-head">
+        <h2>사업자 정보 <span lang="en">Business Information</span></h2>
+      </div>
       <dl>
         <div><dt>Company Name (상호)</dt><dd>AgainWard Studio (이어하기 스튜디오)</dd></div>
         <div><dt>Representative (대표자)</dt><dd>Hyoki Kim (김효기)</dd></div>
@@ -91,14 +198,16 @@
     </div>
     <div class="foot-bar">
       <span>© 2026 AgainWard Studio · <a href="https://againwardstudio.com">againwardstudio.com</a></span>
-      <nav class="legal" aria-label="개인정보처리방침">
-        <a href="privacy.html">스튜디오 개인정보처리방침</a>
-        <a href="tongtong/privacy/">통통연금술</a>
-        <a href="grandma/privacy/">할머니의 이야기</a>
-        <a href="moms-album/privacy/">엄마의 사진첩</a>
+      <nav class="legal" aria-label="개인정보처리방침" data-i18n-aria="legal.aria">
+        <a href="privacy.html" data-href-ko="privacy.html" data-href-en="privacy.html#english" data-i18n="legal.studio">스튜디오 개인정보처리방침</a>
+        <a href="tongtong/privacy/" data-href-ko="tongtong/privacy/" data-href-en="tongtong/privacy/#en" data-i18n="legal.tt">통통연금술</a>
+        <a href="grandma/privacy/" data-href-ko="grandma/privacy/" data-href-en="grandma/privacy/#en" data-i18n="legal.grandma">할머니의 이야기</a>
+        <a href="moms-album/privacy/" data-href-ko="moms-album/privacy/" data-href-en="moms-album/privacy/#en" data-i18n="legal.album">엄마의 사진첩</a>
       </nav>
     </div>
   </div>
 </footer>
+
+<script src="assets/i18n.js"></script>
 </body>
 </html>
