@@ -71,6 +71,19 @@
       'legal.grandma': '할머니의 이야기',
       'legal.album': '엄마의 사진첩',
 
+      /* Business info */
+      'biz.title': '사업자 정보',
+      'biz.name.l': '상호',
+      'biz.rep.l': '대표자',
+      'biz.reg.l': '사업자등록번호',
+      'biz.reg.link': '사업자정보 확인',
+      'biz.mail.l': '통신판매업 신고번호',
+      'biz.mail.v': '제 2026-서울구로-2027 호 (신고기관: 서울특별시 구로구)',
+      'biz.email.l': '전자우편',
+      'biz.host.l': '호스팅서비스 제공자',
+      'biz.addr.l': '주소',
+      'biz.addr.v': '서울특별시 구로구 구로중앙로 207, B1층 B36-가6호(구로동, 오퍼스1)',
+
       /* TongTong Detail */
       'tt.title': '통통연금술 | 이어하기 스튜디오',
       'tt.desc': '구슬을 튕겨 적을 부수고, 연성을 골라 강해지는 벽돌깨기 로그라이트 통통연금술. Google Play에서 만나 보세요.',
@@ -240,8 +253,8 @@
 
       'home.grandma.badge': 'Coming Soon',
       'home.grandma.genre': 'Story Puzzle',
-      'home.grandma.series': 'Pieces of Those Days',
-      'home.grandma.title': "Grandma's Story",
+      'home.grandma.series': "Grandma's Story",
+      'home.grandma.title': 'Pieces of Those Days',
       'home.grandma.desc': 'What did this village look like when Grandma was a child?',
       'home.grandma.alt': 'Grandma and two children unfolding an illustrated village map together',
 
@@ -269,6 +282,19 @@
       'legal.tt': 'TongTong Alchemy',
       'legal.grandma': "Grandma's Story",
       'legal.album': "Mom's Photo Album",
+
+      /* Business info */
+      'biz.title': 'Business Information',
+      'biz.name.l': 'Company Name',
+      'biz.rep.l': 'Representative',
+      'biz.reg.l': 'Business Reg. No.',
+      'biz.reg.link': 'Verify business registration',
+      'biz.mail.l': 'Mail-Order Sales Reg. No.',
+      'biz.mail.v': 'No. 2026-Seoul Guro-2027 (Reported to: Guro-gu Office, Seoul)',
+      'biz.email.l': 'Email',
+      'biz.host.l': 'Hosting Provider',
+      'biz.addr.l': 'Address',
+      'biz.addr.v': 'B36-ga-6-ho, 207 Gurojungang-ro, Guro-gu, Seoul, 08216, Republic of Korea',
 
       /* TongTong Detail */
       'tt.title': 'TongTong Alchemy | AgainWard Studio',
@@ -358,9 +384,9 @@
       /* Grandma's Story Detail */
       'gm.title': "Pieces of Those Days: Grandma's Story | AgainWard Studio",
       'gm.desc': "Follow Grandma's old map through a small village, solve puzzles, and find ten memories in Pieces of Those Days: Grandma's Story, a story puzzle for families.",
-      'gm.badge': 'Pieces of Those Days Series',
+      'gm.badge': "Grandma's Story",
       'gm.soon': 'Coming Soon to Google Play',
-      'gm.name': 'Grandma\'s Story',
+      'gm.name': 'Pieces of Those Days',
       'gm.status': 'Story Puzzle · Ages 6–10',
       'gm.hook': 'What did this village look like when Grandma was a child?',
       'gm.pitch': 'Follow an old map and picture notes through a small village, solve puzzles, and find ten memories.',
