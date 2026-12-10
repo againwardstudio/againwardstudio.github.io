@@ -30,6 +30,7 @@
       'home.tt.ctaPlay': 'Google Play에서 받기',
       'home.tt.ctaMore': '게임 소개 보기',
       'home.tt.alt': '통통연금술의 꼬마 연금술사',
+      'home.tt.gameplayAlt': '연금술사가 쏜 구슬이 적을 향해 튕기는 실제 플레이 화면',
 
       'home.album.badge': '출시 준비 중',
       'home.album.genre': '이야기 퍼즐',
@@ -242,6 +243,7 @@
       'home.tt.ctaPlay': 'Get it on Google Play',
       'home.tt.ctaMore': 'Explore Game',
       'home.tt.alt': 'The little alchemist from TongTong Alchemy',
+      'home.tt.gameplayAlt': 'Gameplay showing the alchemist’s orbs bouncing toward enemies',
 
       'home.album.badge': 'Coming Soon',
       'home.album.genre': 'Story Puzzle',
