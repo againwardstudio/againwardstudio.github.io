@@ -135,14 +135,14 @@
       'ma.status': '이야기 퍼즐 · 7~12세',
       'ma.name': '엄마의 사진첩',
       'ma.hook': '빛바랜 사진 한 장에 남은 엄마의 어린 시절',
-      'ma.pitch': '사진 속 장면을 살펴보고 맞추며, 비어 있는 마지막 한 칸의 이야기를 따라가는 퍼즐',
+      'ma.pitch': '1990년대 엄마의 어린 시절을 따라 사진첩을 펼치며 100가지 퍼즐과 추억을 찾아요',
       'ma.soon': 'Google Play 출시 준비 중',
       'ma.about.title': '게임 소개',
-      'ma.about.lead': '엄마의 오래된 사진첩을 펼치면 마지막 한 칸이 비어 있어요. 사진 바깥에서 친구들의 여름을 찍던 어린 엄마를 알아 가며, 그날의 이야기를 한 장씩 따라가 보세요. 한국어, English, 日本語, 简体中文, 繁體中文을 지원합니다.',
+      'ma.about.lead': '한 칸이 비어 있는 엄마의 오래된 사진첩을 함께 펼쳐 보세요. 1990년대 어느 여름날, 어린 시절의 엄마 ‘서연’과 친구들 ‘도윤’, ‘나래’가 사진기와 수첩을 들고 남긴 하루의 기록을 따라갑니다. 한국어, English, 日本語, 简体中文, 繁體中文을 지원합니다.',
       'ma.feat1.title': '열 장의 이야기, 백 개의 놀이',
       'ma.feat1.desc': '이야기를 이어 가는 놀이 80개와 언제든 따로 즐기는 선택 놀이 20개가 열 장에 걸쳐 펼쳐집니다.',
       'ma.feat2.title': '보고, 놓고, 이어 보기',
-      'ma.feat2.desc': '빈자리를 찾고, 조각을 놓고, 순서를 바꾸고, 길을 잇고, 그림을 그려 가며 푸는 여러 가지 놀이가 있습니다.',
+      'ma.feat2.desc': '틀린 그림 찾기, 사진 조각 맞추기, 물 따르기, 밀기 퍼즐, 대칭·접기, 자와 컴퍼스로 자리 찾기 등 여러 가지 놀이가 있습니다.',
       'ma.feat3.title': '막히면 단계별 도움',
       'ma.feat3.desc': '도움은 세 단계로 나뉘어 있고, 이미 놓은 조각을 지우거나 대신 풀어 주지 않습니다. 아이가 스스로 끝까지 풀 수 있어요.',
       'ma.info.title': '알아 두세요',
@@ -161,6 +161,13 @@
       'ma.faq3.a': '아니요. 이 게임에는 광고가 없습니다.',
       'ma.faq4.q': '게임 진행 기록은 어디에 저장되나요?',
       'ma.faq4.a': '진행과 설정, 구매 여부는 기기 안의 게임 저장 파일에 기록됩니다. 개발자에게 전송되지 않기 때문에 개발자가 저장 기록을 확인하거나 대신 복구해 드릴 수 없습니다.',
+      'ma.faqO.q': '인터넷이 없어도 할 수 있나요?',
+      'ma.faqO.a': '네. 게임은 오프라인에서 할 수 있습니다. 구매하거나 구매를 복원할 때만 Google Play 연결이 필요합니다.',
+      'ma.shots.title': '게임 화면',
+      'ma.shot.spot': '틀린 그림 찾기',
+      'ma.shot.map': '자와 컴퍼스로 자리 찾기',
+      'ma.shot.slide': '밀어서 맞추는 사진',
+      'ma.shot.memory': '장마다 열리는 추억 장면',
       'ma.faq5.q': '앱을 다시 설치하거나 휴대폰을 바꾸면 진행 기록이 남나요?',
       'ma.faq5.a': '앱을 삭제하거나 앱 데이터를 지우면 기기의 저장 파일도 함께 삭제됩니다. 기기의 Android 백업(Google 계정 백업)이 켜져 있으면 앱을 다시 설치하거나 새 기기로 옮길 때 진행을 되살릴 수 있습니다. 삭제하거나 옮기기 전에 백업 설정을 확인해 주세요.',
       'ma.faq6.q': '구매했는데 2장 이후가 열리지 않아요.',
@@ -348,14 +355,14 @@
       'ma.status': 'Story Puzzle · Ages 7–12',
       'ma.name': "Mom's Photo Album",
       'ma.hook': "Mom's childhood preserved in a faded summer photograph",
-      'ma.pitch': 'Observe illustrated scenes and solve gentle puzzles to uncover the story behind the last empty frame.',
+      'ma.pitch': 'Follow Mom\'s childhood through 100 cozy story puzzles.',
       'ma.soon': 'Coming Soon to Google Play',
       'ma.about.title': 'About the Game',
-      'ma.about.lead': "Open Mom's old photo album and you will find the very last frame left empty. Meet young Mom behind the camera capturing her friends' summer, and follow the story one photograph at a time. Supports 한국어, English, 日本語, 简体中文, and 繁體中文.",
+      'ma.about.lead': 'Open Mom’s old photo album—where the very last slot is still empty. Follow a warm summer day in the 1990s with young Mom (Seoyeon) and her friends Doyun and Narae as they capture photos, sketches, and little notes together. Supports 한국어, English, 日本語, 简体中文, and 繁體中文.',
       'ma.feat1.title': '10 Chapters, 100 Puzzles',
       'ma.feat1.desc': 'Enjoy 80 story puzzles that advance the tale plus 20 optional bonus puzzles to revisit anytime across ten chapters.',
       'ma.feat2.title': 'Look, Place, and Connect',
-      'ma.feat2.desc': 'Find missing details, place pieces, reorder moments, connect paths, and trace drawings across varied hands-on activities.',
+      'ma.feat2.desc': 'Spot the difference, rebuild photos, pour water, slide pieces, fold and mirror shapes, and find places with a ruler and compass.',
       'ma.feat3.title': 'Gentle 3-Step Hints',
       'ma.feat3.desc': 'Hints unfold in three gentle steps without erasing placed pieces or solving the puzzle for you—so kids can finish proudly on their own.',
       'ma.info.title': 'Good to Know',
@@ -374,6 +381,13 @@
       'ma.faq3.a': 'No. This game contains zero ads.',
       'ma.faq4.q': 'Where is my game progress saved?',
       'ma.faq4.a': 'Your progress, settings, and unlock status are stored locally on your device. Because nothing is sent to us, the developer cannot inspect or manually restore save files.',
+      'ma.faqO.q': 'Can I play without an internet connection?',
+      'ma.faqO.a': 'Yes. The game plays offline. A Google Play connection is only needed to make or restore a purchase.',
+      'ma.shots.title': 'Screenshots',
+      'ma.shot.spot': 'Spot the difference',
+      'ma.shot.map': 'Find the spot with ruler and compass',
+      'ma.shot.slide': 'Slide the photo back together',
+      'ma.shot.memory': 'A memory in every chapter',
       'ma.faq5.q': 'Will my progress remain if I reinstall or switch phones?',
       'ma.faq5.a': 'Uninstalling the app or clearing app data deletes the local save file. If Android Backup (Google account backup) is enabled, your progress can be restored when reinstalling or switching phones. Please check your backup settings beforehand.',
       'ma.faq6.q': 'I purchased the full game, but Chapters 2–10 are still locked.',
@@ -477,6 +491,11 @@
     document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
       var key = el.getAttribute('data-i18n-aria');
       if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
+    });
+
+    document.querySelectorAll('[data-src-ko]').forEach(function (el) {
+      var source = el.getAttribute(lang === 'en' ? 'data-src-en' : 'data-src-ko');
+      if (source && el.getAttribute('src') !== source) el.setAttribute('src', source);
     });
 
     document.querySelectorAll('[data-href-ko]').forEach(function (el) {
