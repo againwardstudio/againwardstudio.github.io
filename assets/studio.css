@@ -338,7 +338,7 @@ html[lang="en"] .intro-title {
 
 /* Featured Game Card (TongTong Alchemy) */
 .bento-featured {
-  grid-column: span 7;
+  grid-column: span 6;
   background: radial-gradient(circle at 82% 28%, #214e52 0%, var(--teal) 56%, var(--teal-deep) 100%);
   border-color: rgba(255, 255, 255, 0.08);
   color: #fff6e5;
@@ -442,12 +442,6 @@ html[lang="en"] .intro-title {
   backdrop-filter: blur(6px);
 }
 
-.badge-dev {
-  background: rgba(18, 63, 94, 0.88);
-  color: #e0f4ff;
-  backdrop-filter: blur(6px);
-}
-
 .btns {
   display: flex;
   flex-wrap: wrap;
@@ -494,9 +488,22 @@ html[lang="en"] .intro-title {
   font-weight: 800;
 }
 
-/* Highlight Upcoming Card (Mom's Photo Album) */
+/* Story puzzle cards */
+.bento-grandma,
 .bento-album {
-  grid-column: span 5;
+  grid-column: span 6;
+}
+
+.bento-grandma .button.ghost {
+  background: var(--teal-soft);
+  color: var(--teal);
+}
+
+.bento-grandma .button.ghost:hover {
+  background: var(--sage-border);
+}
+
+.bento-album {
   background: var(--warm-card);
   border-color: var(--warm-border);
 }
@@ -508,17 +515,12 @@ html[lang="en"] .intro-title {
 }
 
 .card-media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  max-height: 265px;
   position: relative;
   overflow: hidden;
   background: #233330;
-}
-
-.bento-album .card-media {
-  aspect-ratio: 16 / 10;
-}
-
-.bento-third .card-media {
-  aspect-ratio: 16 / 10;
 }
 
 .card-media img {
@@ -538,6 +540,16 @@ html[lang="en"] .intro-title {
   left: 14px;
 }
 
+.bento-grandma .card-media {
+  aspect-ratio: 720 / 460;
+  max-height: none;
+}
+
+.bento-grandma .badge {
+  top: auto;
+  bottom: 14px;
+}
+
 .card-body {
   padding: 20px 22px 22px;
   display: flex;
@@ -554,10 +566,6 @@ html[lang="en"] .intro-title {
 
 .bento-album .card-meta {
   color: var(--warm-accent);
-}
-
-.bento-office .card-meta {
-  color: #2b627a;
 }
 
 .card-body h3 {
@@ -607,14 +615,9 @@ html[lang="en"] .intro-title {
   text-underline-offset: 4px;
 }
 
-/* Bottom Row Bento Cards */
-.bento-third {
-  grid-column: span 4;
-}
-
 /* Studio & Contact Bento Card */
 .bento-studio {
-  grid-column: span 4;
+  grid-column: span 6;
   background: var(--sage-card);
   border-color: var(--sage-border);
   padding: 22px;
@@ -1035,6 +1038,10 @@ html[lang="en"] .intro-title {
   text-underline-offset: 4px;
 }
 
+.legal strong {
+  color: var(--ink);
+}
+
 .legal {
   display: flex;
   flex-wrap: wrap;
@@ -1061,13 +1068,6 @@ html[lang="en"] .intro-title {
 /* Responsive */
 @media (max-width: 980px) {
   .bento-featured,
-  .bento-album {
-    grid-column: span 12;
-  }
-  .bento-third,
-  .bento-studio {
-    grid-column: span 6;
-  }
   .bento-studio {
     grid-column: span 12;
   }
@@ -1109,7 +1109,8 @@ html[lang="en"] .intro-title {
   .featured-art a { max-width: min(176px, 20svh); }
   .featured-inner .button { padding: 11px 13px; }
   .game-hero { grid-template-columns: 1fr; }
-  .bento-third {
+  .bento-album,
+  .bento-grandma {
     grid-column: span 12;
   }
   .game-hero-media {
