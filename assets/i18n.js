@@ -62,6 +62,7 @@
       'legal.games': '게임별 개인정보처리방침',
       'legal.studio': '스튜디오 개인정보처리방침',
       'legal.tt': '통통연금술',
+      'legal.popbrew': '통통연금술: 마법의 솥',
       'legal.grandma': '할머니의 이야기',
       'legal.album': '엄마의 사진첩',
 
@@ -274,6 +275,7 @@
       'legal.games': 'Game Privacy Policies',
       'legal.studio': 'Studio Privacy Policy',
       'legal.tt': 'TongTong Alchemy',
+      'legal.popbrew': 'Popbrew: Cauldron March',
       'legal.grandma': "Grandma's Story",
       'legal.album': "Mom's Photo Album",
 
