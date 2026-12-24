@@ -309,115 +309,91 @@ html[lang="en"] .intro-title {
   color: var(--ink);
 }
 
-/* Bento Grid */
-.bento-section {
-  padding-bottom: 24px;
-}
+/* Game cards: one shape for every game */
+.games-section { padding-bottom: 28px; }
 
-.bento-grid {
+.game-grid {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 
-.bento-card {
-  border-radius: var(--radius-xl);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--surface);
+.game-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.game-card {
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
   transition: transform 0.22s ease, box-shadow 0.22s ease;
-  position: relative;
 }
 
-.bento-card.interactive:hover {
+.game-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 14px 34px rgba(20, 29, 27, 0.08);
 }
 
-/* Featured Game Card (TongTong Alchemy) */
-.bento-featured {
-  grid-column: span 6;
-  background: radial-gradient(circle at 82% 28%, #214e52 0%, var(--teal) 56%, var(--teal-deep) 100%);
-  border-color: rgba(255, 255, 255, 0.08);
-  color: #fff6e5;
-  padding: clamp(24px, 3vw, 34px);
-  justify-content: center;
-  min-height: 360px;
+.card-media {
+  display: block;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--teal);
 }
 
-.featured-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
-  grid-template-areas: "copy art" "actions art";
-  grid-template-rows: auto auto;
-  align-content: center;
-  align-items: center;
-  gap: 22px;
+.card-media img {
+  width: 100%;
   height: 100%;
+  object-fit: cover;
 }
 
-.featured-inner > .btns { grid-area: actions; margin-top: 0; }
+.card-media .badge {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+}
 
-.featured-copy {
-  grid-area: copy;
+.card-body {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  z-index: 1;
+  flex: 1;
+  gap: 6px;
+  padding: 16px 18px 18px;
 }
 
-.featured-copy h2 {
-  font-size: clamp(32px, 3.6vw, 46px);
-  font-weight: 900;
-  line-height: 1.12;
-  letter-spacing: -0.045em;
+.card-meta {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--teal-accent);
 }
 
-.featured-copy h2 a:hover {
+.card-body h2,
+.card-body h3 {
+  font-size: 21px;
+  font-weight: 850;
+  line-height: 1.28;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+
+.card-body h2 a:hover,
+.card-body h3 a:hover {
   text-decoration: underline;
-  text-underline-offset: 6px;
-  text-decoration-thickness: 2.5px;
+  text-underline-offset: 4px;
 }
 
-.featured-hook {
-  font-size: clamp(16px, 1.5vw, 19px);
-  font-weight: 700;
-  color: #fff6e5;
-}
-
-.featured-desc {
+.card-summary {
   font-size: 14px;
-  color: #c8deda;
+  color: var(--muted);
   line-height: 1.6;
-  max-width: 42ch;
+  margin-bottom: 8px;
 }
 
-.featured-art {
-  grid-area: art;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.featured-art a {
-  display: block;
-  width: 100%;
-  max-width: 178px;
-}
-
-.featured-art img {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28);
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.bento-featured:hover .featured-art img {
-  transform: translateY(-4px) scale(1.03);
+.card-body .button {
+  align-self: flex-start;
+  margin-top: auto;
 }
 
 /* Badges & Buttons */
@@ -436,10 +412,9 @@ html[lang="en"] .intro-title {
   color: #172925;
 }
 
-.badge-dark {
-  background: rgba(20, 29, 27, 0.84);
-  color: #fff4dc;
-  backdrop-filter: blur(6px);
+.badge-soon {
+  background: #fff7de;
+  color: #66421a;
 }
 
 .btns {
@@ -467,190 +442,24 @@ html[lang="en"] .intro-title {
   transform: translateY(-1px);
 }
 
-.button.ghost {
-  background: rgba(255, 255, 255, 0.1);
-  color: #fff6e5;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
-}
-
-.button.ghost:hover {
-  background: rgba(255, 255, 255, 0.18);
-}
-
-.pill-soon {
-  display: inline-flex;
-  align-items: center;
-  padding: 10px 18px;
-  border-radius: 12px;
-  box-shadow: inset 0 0 0 1.5px var(--sun);
-  color: var(--sun);
-  font-size: 13.5px;
-  font-weight: 800;
-}
-
-/* Story puzzle cards */
-.bento-popbrew,
-.bento-grandma,
-.bento-album {
-  grid-column: span 6;
-}
-
-.bento-grandma .button.ghost {
+.button.quiet {
   background: var(--teal-soft);
   color: var(--teal);
 }
 
-.bento-grandma .button.ghost:hover {
-  background: var(--sage-border);
-}
+.button.quiet:hover { background: var(--sage-border); }
 
-.bento-album .button.ghost {
-  background: rgba(255, 255, 255, 0.6);
-  color: var(--warm-ink);
-}
-
-.bento-album .button.ghost:hover {
-  background: #ffffff;
-}
-
-.bento-album {
-  background: var(--warm-card);
-  border-color: var(--warm-border);
-}
-
-.card-stretch-link {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-
-.card-media {
-  display: block;
-  aspect-ratio: 16 / 9;
-  max-height: 265px;
-  position: relative;
-  overflow: hidden;
-  background: #233330;
-}
-
-.card-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.bento-card.interactive:hover .card-media img {
-  transform: scale(1.04);
-}
-
-.card-media .badge {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-}
-
-.bento-popbrew .card-media {
-  aspect-ratio: 1024 / 500;
-  max-height: none;
-}
-
-.bento-popbrew .badge {
-  align-self: flex-start;
-}
-
-.bento-popbrew .btns,
-.bento-grandma .btns,
-.bento-album .btns {
-  margin-top: auto;
-  padding-top: 6px;
-}
-
-.bento-album .card-media,
-.bento-grandma .card-media {
-  aspect-ratio: 720 / 460;
-  max-height: none;
-}
-
-.bento-album .badge,
-.bento-grandma .badge {
-  top: auto;
-  bottom: 14px;
-}
-
-.card-body {
-  padding: 20px 22px 22px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  gap: 8px;
-}
-
-.card-meta {
-  font-size: 12px;
-  font-weight: 800;
-  color: var(--teal-accent);
-}
-
-.bento-album .card-meta {
-  color: var(--warm-accent);
-}
-
-.card-body h3 {
-  font-size: clamp(20px, 1.9vw, 24px);
-  font-weight: 850;
-  line-height: 1.28;
-  letter-spacing: -0.035em;
-  color: var(--ink);
-}
-
-.card-body h3 small {
-  display: block;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--muted);
-  margin-bottom: 2px;
-  letter-spacing: -0.01em;
-}
-
-.bento-album .card-body h3 small {
-  color: var(--warm-accent);
-}
-
-.card-summary {
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.6;
-}
-
-.bento-album .card-summary {
-  color: var(--warm-ink);
-}
-
-.card-cta {
-  margin-top: auto;
-  padding-top: 8px;
-  display: inline-flex;
+/* Studio & contact */
+.studio-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   align-items: center;
-  gap: 6px;
-  font-size: 13.5px;
-  font-weight: 800;
-  color: var(--teal);
-}
-
-.card-stretch-link:hover .card-cta {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-/* Studio & Contact Bento Card */
-.bento-studio {
-  grid-column: span 12;
+  gap: 18px 36px;
+  margin-bottom: 18px;
+  padding: 24px 26px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--sage-border);
   background: var(--sage-card);
-  border-color: var(--sage-border);
-  padding: 22px;
-  justify-content: space-between;
-  gap: 18px;
 }
 
 .studio-kicker {
@@ -662,7 +471,7 @@ html[lang="en"] .intro-title {
   margin-bottom: 8px;
 }
 
-.bento-studio h2 {
+.studio-block h2 {
   font-size: 22px;
   font-weight: 850;
   letter-spacing: -0.035em;
@@ -679,8 +488,6 @@ html[lang="en"] .intro-title {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding-top: 14px;
-  border-top: 1px solid #c7d5c3;
 }
 
 .contact-pill {
@@ -844,12 +651,8 @@ html[lang="en"] .intro-title {
   border-radius: 18px;
   width: 100%;
   height: auto;
-}
-
-.game-hero-media.contain-art img {
-  max-width: 320px;
-  border-radius: 50%;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 .game-hero-media.cover-art img {
@@ -927,10 +730,6 @@ html[lang="en"] .intro-title {
   text-decoration: underline;
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
-}
-
-.faq-section {
-  padding: 44px 0 60px;
 }
 
 .faq-list {
@@ -1077,6 +876,7 @@ html[lang="en"] .intro-title {
 }
 
 .subpage-footer {
+  margin-top: 60px;
   border-top: 1px solid var(--border);
   padding: 24px 0 36px;
   display: flex;
@@ -1095,9 +895,9 @@ html[lang="en"] .intro-title {
 
 /* Responsive */
 @media (max-width: 980px) {
-  .bento-featured,
-  .bento-studio {
-    grid-column: span 12;
+  .game-grid,
+  .game-grid.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .values-grid,
   .info-grid {
@@ -1126,27 +926,10 @@ html[lang="en"] .intro-title {
   .intro-strip { padding: 16px 0; }
   .intro-title { font-size: clamp(21px, 5vw, 27px); }
   .eyebrow-pill { display: none; }
-  .bento-featured { min-height: 0; padding: clamp(16px, 4vw, 24px); }
-  .featured-inner {
-    grid-template-columns: minmax(0, 1fr) minmax(0, .88fr);
-    grid-template-areas: "copy art" "actions actions";
-    gap: 16px;
-  }
-  .featured-copy { gap: 8px; }
-  .featured-copy h2 { font-size: clamp(24px, 6.8vw, 38px); }
-  .featured-art a { max-width: min(176px, 20svh); }
-  .featured-inner .button { padding: 11px 13px; }
+  .studio-block { grid-template-columns: 1fr; padding: 20px; }
   .game-hero { grid-template-columns: 1fr; }
-  .bento-popbrew,
-  .bento-album,
-  .bento-grandma {
-    grid-column: span 12;
-  }
   .game-hero-media {
     order: -1;
-  }
-  .game-hero-media.contain-art img {
-    max-width: 220px;
   }
   .faq-list details {
     padding: 14px 16px;
@@ -1167,15 +950,19 @@ html[lang="en"] .intro-title {
   }
 }
 
-@media (max-width: 400px) and (max-height: 600px) {
-  .intro-strip { padding: 10px 0; }
-  .featured-desc { font-size: 13px; line-height: 1.45; }
-  .featured-inner { gap: 12px; }
-}
-
 /* Game screenshots */
 .shot-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .shot{margin:0}
 .shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid rgba(20,29,27,.12)}
-.shot figcaption{margin-top:10px;font-size:13px;text-align:center;opacity:.75}
+.shot figcaption{margin-top:10px;font-size:13px;text-align:center;color:var(--muted)}
 @media(max-width:760px){.shot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
+#shots, #games { scroll-margin-top: 88px; }
+
+@media (max-width: 620px) {
+  .game-grid,
+  .game-grid.four {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}

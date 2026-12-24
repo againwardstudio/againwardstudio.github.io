@@ -1,19 +1,20 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- build.py가 만든 파일입니다. games.json이나 site/에서 고쳐 주세요. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f8f8f5">
-<link rel="stylesheet" href="assets/studio.css?v=20261224">
+<link rel="stylesheet" href="assets/studio.css?v=07ef27023b">
 <title>이어하기 스튜디오 | AgainWard Studio</title>
-<meta name="description" content="이어하기 스튜디오의 통통연금술, 통통연금술: 마법의 솥, 그날의 조각들: 할머니의 이야기와 엄마의 사진첩을 Google Play에서 만나 보세요.">
+<meta name="description" content="서울의 독립 게임 개발사 이어하기 스튜디오의 모바일 게임. 통통연금술, 마법의 솥, 할머니의 이야기, 엄마의 사진첩.">
 <link rel="canonical" href="https://againwardstudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="이어하기 스튜디오 | AgainWard Studio">
 <meta property="og:title" content="이어하기 스튜디오 | AgainWard Studio">
-<meta property="og:description" content="서울의 독립 게임 개발사 이어하기 스튜디오. 통통연금술과 그날의 조각들 시리즈를 만나 보세요.">
+<meta property="og:description" content="서울의 독립 게임 개발사 이어하기 스튜디오의 모바일 게임. 통통연금술, 마법의 솥, 할머니의 이야기, 엄마의 사진첩.">
 <meta property="og:url" content="https://againwardstudio.com/">
-<meta property="og:image" content="https://againwardstudio.com/assets/alchemy.webp">
+<meta property="og:image" content="https://againwardstudio.com/assets/tongtong/cover-ko.webp">
 </head>
 <body data-page="home">
 <a class="skip" href="#main" data-i18n="skip">본문으로</a>
@@ -51,123 +52,80 @@
       </div>
     </section>
 
-    <section class="bento-section" id="games" aria-label="Games">
-      <div class="bento-grid">
-        <!-- Featured Live Game: TongTong Alchemy -->
-        <article class="bento-card bento-featured" id="feature" aria-labelledby="tt-heading">
-          <div class="featured-inner">
-            <div class="featured-copy">
-              <span class="badge badge-live" data-i18n="game.live">Google Play 출시</span>
-              <h2 id="tt-heading"><a href="tongtong/" data-i18n="home.tt.title">통통연금술</a></h2>
-              <p class="featured-desc" data-i18n="home.tt.desc">구슬을 튕겨 적을 부수고, 15가지 연성을 조합해 강해지는 한 손 아케이드 게임.</p>
-            </div>
-            <div class="featured-art">
-              <a href="tongtong/" tabindex="-1">
-                <img src="assets/tongtong-flight.webp" width="540" height="960" alt="연금술사가 쏜 구슬이 적을 향해 튕기는 실제 플레이 화면" data-i18n-alt="home.tt.gameplayAlt" fetchpriority="high">
-              </a>
-            </div>
-            <div class="btns">
-                <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.tongtong" target="_blank" rel="noopener">
-                  <span data-i18n="game.download">Google Play에서 받기</span><span aria-hidden="true">→</span>
-                </a>
-                <a class="button ghost" href="tongtong/">
-                  <span data-i18n="game.details">게임 소개 보기</span><span aria-hidden="true">→</span>
-                </a>
-              </div>
-          </div>
-        </article>
-
-        <article class="bento-card bento-popbrew" aria-labelledby="popbrew-heading">
-          <div class="card-media">
-            <img src="assets/popbrew-ko.webp" data-src-ko="assets/popbrew-ko.webp" data-src-en="assets/popbrew-en.webp" width="1024" height="500" alt="마법의 솥을 젓는 꼬마 연금술사와 동료들" data-i18n-alt="home.popbrew.alt">
-          </div>
+    <section class="games-section" id="games" aria-label="게임" data-i18n-aria="nav.games">
+      <div class="game-grid four">
+        <article class="game-card" aria-labelledby="card-tongtong">
+          <a class="card-media" href="tongtong/" tabindex="-1">
+            <img src="assets/tongtong/cover-ko.webp" data-src-ko="assets/tongtong/cover-ko.webp" data-src-en="assets/tongtong/cover-en.webp" width="960" height="540" alt="구슬을 튕기는 꼬마 연금술사와 몬스터들" data-i18n-alt="g.tongtong.alt">
+            <span class="badge badge-live" data-i18n="status.live">Google Play 출시</span>
+          </a>
           <div class="card-body">
-            <span class="badge badge-live" data-i18n="game.live">Google Play 출시</span>
-            <p class="card-meta" data-i18n="home.popbrew.genre">전략 · 동료 합성</p>
-            <h3 id="popbrew-heading" data-i18n="home.popbrew.title">통통연금술: 마법의 솥</h3>
-            <p class="card-summary" data-i18n="home.popbrew.desc">마법의 솥에서 동료를 연성하고 합성해 출격시키세요. 여섯 동료와 함께 30개의 성문을 돌파하는 원정이 시작됩니다.</p>
-            <div class="btns">
-              <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.popbrew" target="_blank" rel="noopener">
-                <span data-i18n="game.download">Google Play에서 받기</span><span aria-hidden="true">→</span>
-              </a>
-            </div>
+            <p class="card-meta" data-i18n="g.tongtong.meta">벽돌깨기 로그라이트</p>
+            <h2 id="card-tongtong"><a href="tongtong/" data-i18n="g.tongtong.name">통통연금술</a></h2>
+            <p class="card-summary" data-i18n="g.tongtong.summary">구슬을 튕겨 적을 부수고, 15가지 연성을 조합해 강해지는 한 손 아케이드 게임.</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.tongtong" target="_blank" rel="noopener"><span data-i18n="cta.play">Google Play에서 받기</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
-
-        <article class="bento-card bento-grandma" aria-labelledby="grandma-heading">
+        <article class="game-card" aria-labelledby="card-popbrew">
+          <a class="card-media" href="popbrew/" tabindex="-1">
+            <img src="assets/popbrew/cover-ko.webp" data-src-ko="assets/popbrew/cover-ko.webp" data-src-en="assets/popbrew/cover-en.webp" width="960" height="540" alt="마법의 솥을 젓는 꼬마 연금술사와 동료들" data-i18n-alt="g.popbrew.alt">
+            <span class="badge badge-live" data-i18n="status.live">Google Play 출시</span>
+          </a>
+          <div class="card-body">
+            <p class="card-meta" data-i18n="g.popbrew.meta">통통연금술 시리즈 · 전략 합성</p>
+            <h2 id="card-popbrew"><a href="popbrew/" data-i18n="g.popbrew.name">마법의 솥</a></h2>
+            <p class="card-summary" data-i18n="g.popbrew.summary">솥에서 동료를 연성하고 합성해, 30개의 성문을 돌파하는 원정을 떠나세요.</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.popbrew" target="_blank" rel="noopener"><span data-i18n="cta.play">Google Play에서 받기</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="game-card" aria-labelledby="card-grandma">
           <a class="card-media" href="grandma/" tabindex="-1">
-            <img src="assets/grandma.webp" width="720" height="460" alt="할머니와 아이가 함께 펼쳐 보는 지도" data-i18n-alt="home.grandma.alt">
-            <span class="badge badge-live" data-i18n="game.live">Google Play 출시</span>
+            <img src="assets/grandma/cover.webp" width="960" height="540" style="object-position:50% 4%" alt="할머니와 아이가 함께 펼쳐 보는 지도" data-i18n-alt="g.grandma.alt">
+            <span class="badge badge-live" data-i18n="status.live">Google Play 출시</span>
           </a>
           <div class="card-body">
-            <p class="card-meta" data-i18n="home.grandma.genre">이야기 퍼즐</p>
-            <h3 id="grandma-heading">
-              <a href="grandma/">
-                <small data-i18n="home.grandma.series">그날의 조각들</small>
-                <span data-i18n="home.grandma.title">할머니의 이야기</span>
-              </a>
-            </h3>
-            <p class="card-summary" data-i18n="home.grandma.desc">할머니가 어렸을 때, 이 마을은 어떤 모습이었을까요?</p>
-            <div class="btns">
-              <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.pieces.grandma" target="_blank" rel="noopener">
-                <span data-i18n="game.download">Google Play에서 받기</span><span aria-hidden="true">→</span>
-              </a>
-              <a class="button ghost" href="grandma/">
-                <span data-i18n="game.details">게임 소개 보기</span><span aria-hidden="true">→</span>
-              </a>
-            </div>
+            <p class="card-meta" data-i18n="g.grandma.meta">그날의 조각들 1편 · 이야기 퍼즐</p>
+            <h2 id="card-grandma"><a href="grandma/" data-i18n="g.grandma.name">할머니의 이야기</a></h2>
+            <p class="card-summary" data-i18n="g.grandma.summary">할머니가 어렸을 때, 이 마을은 어떤 모습이었을까요?</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.pieces.grandma" target="_blank" rel="noopener"><span data-i18n="cta.play">Google Play에서 받기</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
-
-        <article class="bento-card bento-album" aria-labelledby="album-heading">
+        <article class="game-card" aria-labelledby="card-moms-album">
           <a class="card-media" href="moms-album/" tabindex="-1">
-            <img src="assets/album.webp" width="720" height="460" loading="lazy" alt="빛바랜 사진 속 세 아이" data-i18n-alt="home.album.alt">
-            <span class="badge badge-live" data-i18n="game.live">Google Play 출시</span>
+            <img src="assets/moms-album/cover.webp" width="960" height="540" loading="lazy" alt="빛바랜 사진 속 세 아이" data-i18n-alt="g.moms-album.alt">
+            <span class="badge badge-live" data-i18n="status.live">Google Play 출시</span>
           </a>
           <div class="card-body">
-            <p class="card-meta" data-i18n="home.album.genre">이야기 퍼즐</p>
-            <h3 id="album-heading">
-              <a href="moms-album/">
-                <small data-i18n="home.album.series">그날의 조각들</small>
-                <span data-i18n="home.album.title">엄마의 사진첩</span>
-              </a>
-            </h3>
-            <p class="card-summary" data-i18n="home.album.desc">빛바랜 사진 한 장에 남은 엄마의 어린 시절. 비어 있는 마지막 한 칸의 이야기를 맞춰 보세요.</p>
-            <div class="btns">
-              <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.pieces.momsalbum" target="_blank" rel="noopener">
-                <span data-i18n="game.download">Google Play에서 받기</span><span aria-hidden="true">→</span>
-              </a>
-              <a class="button ghost" href="moms-album/">
-                <span data-i18n="game.details">게임 소개 보기</span><span aria-hidden="true">→</span>
-              </a>
-            </div>
+            <p class="card-meta" data-i18n="g.moms-album.meta">그날의 조각들 2편 · 이야기 퍼즐</p>
+            <h2 id="card-moms-album"><a href="moms-album/" data-i18n="g.moms-album.name">엄마의 사진첩</a></h2>
+            <p class="card-summary" data-i18n="g.moms-album.summary">빛바랜 사진 한 장에 남은 엄마의 어린 시절. 비어 있는 마지막 한 칸의 이야기를 맞춰 보세요.</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.againward.pieces.momsalbum" target="_blank" rel="noopener"><span data-i18n="cta.play">Google Play에서 받기</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
+      </div>
+    </section>
 
-        <!-- Studio & Contact Bento Card -->
-        <section class="bento-card bento-studio" id="studio" aria-labelledby="studio-heading">
-          <div>
-            <p class="studio-kicker" data-i18n="home.studio.kicker">THE STUDIO</p>
-            <h2 id="studio-heading" data-i18n="home.studio.title">이어하기 스튜디오</h2>
-            <p class="studio-bio" data-i18n="home.studio.bio">서울에서 모바일·온라인 게임을 만드는 독립 개발사입니다. 한 손으로 즐기는 아케이드부터 가족의 기억을 따라가는 퍼즐까지, 다양한 방식으로 플레이어를 만납니다.</p>
-          </div>
-          <div class="contact-stack" id="contact">
-            <a class="contact-pill" href="mailto:contact@againwardstudio.com">
-              <span>
-                <small data-i18n="home.contact.biz">사업 · 협업</small>
-                <strong>contact@againwardstudio.com</strong>
-              </span>
-              <span class="arrow" aria-hidden="true">→</span>
-            </a>
-            <a class="contact-pill" href="mailto:support@againwardstudio.com">
-              <span>
-                <small data-i18n="home.contact.sup">플레이어 지원</small>
-                <strong>support@againwardstudio.com</strong>
-              </span>
-              <span class="arrow" aria-hidden="true">→</span>
-            </a>
-          </div>
-        </section>
+    <section class="studio-block" id="studio" aria-labelledby="studio-heading">
+      <div>
+        <p class="studio-kicker" data-i18n="home.studio.kicker">THE STUDIO</p>
+        <h2 id="studio-heading" data-i18n="home.studio.title">이어하기 스튜디오</h2>
+        <p class="studio-bio" data-i18n="home.studio.bio">서울에서 모바일·온라인 게임을 만드는 독립 개발사입니다. 한 손으로 즐기는 아케이드부터 가족의 기억을 따라가는 퍼즐까지, 다양한 방식으로 플레이어를 만납니다.</p>
+      </div>
+      <div class="contact-stack" id="contact">
+        <a class="contact-pill" href="mailto:contact@againwardstudio.com">
+          <span>
+            <small data-i18n="home.contact.biz">사업 · 협업</small>
+            <strong>contact@againwardstudio.com</strong>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="contact-pill" href="mailto:support@againwardstudio.com">
+          <span>
+            <small data-i18n="home.contact.sup">플레이어 지원</small>
+            <strong>support@againwardstudio.com</strong>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
 
@@ -211,15 +169,15 @@
       <nav class="legal" aria-label="개인정보처리방침" data-i18n-aria="legal.aria">
         <a href="privacy.html" data-href-ko="privacy.html" data-href-en="privacy.html#english" data-i18n="legal.studio">스튜디오 개인정보처리방침</a>
         <strong data-i18n="legal.games">게임별 개인정보처리방침</strong>
-        <a href="tongtong/privacy/" data-href-ko="tongtong/privacy/" data-href-en="tongtong/privacy/#en" data-i18n="legal.tt">통통연금술</a>
-        <a href="popbrew/privacy/" data-href-ko="popbrew/privacy/" data-href-en="popbrew/privacy/#en" data-i18n="legal.popbrew">통통연금술: 마법의 솥</a>
-        <a href="grandma/privacy/" data-href-ko="grandma/privacy/" data-href-en="grandma/privacy/#en" data-i18n="legal.grandma">할머니의 이야기</a>
-        <a href="moms-album/privacy/" data-href-ko="moms-album/privacy/" data-href-en="moms-album/privacy/#en" data-i18n="legal.album">엄마의 사진첩</a>
+        <a href="tongtong/privacy/" data-href-ko="tongtong/privacy/" data-href-en="tongtong/privacy/#en" data-i18n="g.tongtong.name">통통연금술</a>
+        <a href="popbrew/privacy/" data-href-ko="popbrew/privacy/" data-href-en="popbrew/privacy/#en" data-i18n="g.popbrew.name">마법의 솥</a>
+        <a href="grandma/privacy/" data-href-ko="grandma/privacy/" data-href-en="grandma/privacy/#en" data-i18n="g.grandma.name">할머니의 이야기</a>
+        <a href="moms-album/privacy/" data-href-ko="moms-album/privacy/" data-href-en="moms-album/privacy/#en" data-i18n="g.moms-album.name">엄마의 사진첩</a>
       </nav>
     </div>
   </div>
 </footer>
 
-<script src="assets/i18n.js?v=20261224"></script>
+<script src="assets/i18n.js?v=bc814b9058"></script>
 </body>
 </html>
