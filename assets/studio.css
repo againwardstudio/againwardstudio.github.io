@@ -489,6 +489,7 @@ html[lang="en"] .intro-title {
 }
 
 /* Story puzzle cards */
+.bento-popbrew,
 .bento-grandma,
 .bento-album {
   grid-column: span 6;
@@ -501,6 +502,15 @@ html[lang="en"] .intro-title {
 
 .bento-grandma .button.ghost:hover {
   background: var(--sage-border);
+}
+
+.bento-album .button.ghost {
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--warm-ink);
+}
+
+.bento-album .button.ghost:hover {
+  background: #ffffff;
 }
 
 .bento-album {
@@ -540,11 +550,29 @@ html[lang="en"] .intro-title {
   left: 14px;
 }
 
+.bento-popbrew .card-media {
+  aspect-ratio: 1024 / 500;
+  max-height: none;
+}
+
+.bento-popbrew .badge {
+  align-self: flex-start;
+}
+
+.bento-popbrew .btns,
+.bento-grandma .btns,
+.bento-album .btns {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.bento-album .card-media,
 .bento-grandma .card-media {
   aspect-ratio: 720 / 460;
   max-height: none;
 }
 
+.bento-album .badge,
 .bento-grandma .badge {
   top: auto;
   bottom: 14px;
@@ -617,7 +645,7 @@ html[lang="en"] .intro-title {
 
 /* Studio & Contact Bento Card */
 .bento-studio {
-  grid-column: span 6;
+  grid-column: span 12;
   background: var(--sage-card);
   border-color: var(--sage-border);
   padding: 22px;
@@ -1109,6 +1137,7 @@ html[lang="en"] .intro-title {
   .featured-art a { max-width: min(176px, 20svh); }
   .featured-inner .button { padding: 11px 13px; }
   .game-hero { grid-template-columns: 1fr; }
+  .bento-popbrew,
   .bento-album,
   .bento-grandma {
     grid-column: span 12;

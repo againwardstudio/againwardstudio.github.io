@@ -15,7 +15,7 @@
 
       /* Home */
       'home.title': '이어하기 스튜디오 | AgainWard Studio',
-      'home.desc': '이어하기 스튜디오의 통통연금술과 그날의 조각들: 할머니의 이야기를 Google Play에서 만나 보세요. 다음 작품은 엄마의 사진첩입니다.',
+      'home.desc': '이어하기 스튜디오의 통통연금술, 통통연금술: 마법의 솥, 그날의 조각들: 할머니의 이야기와 엄마의 사진첩을 Google Play에서 만나 보세요.',
       'home.eyebrow': '서울 독립 게임 개발사',
       'home.headline': '잠깐 멈췄다 다시 이어 하고 싶은 게임을 만듭니다.',
       'home.chip.store': 'Google Play',
@@ -32,7 +32,11 @@
       'home.tt.alt': '통통연금술의 꼬마 연금술사',
       'home.tt.gameplayAlt': '연금술사가 쏜 구슬이 적을 향해 튕기는 실제 플레이 화면',
 
-      'home.album.badge': '출시 준비 중',
+      'home.popbrew.genre': '전략 · 동료 합성',
+      'home.popbrew.title': '통통연금술: 마법의 솥',
+      'home.popbrew.desc': '마법의 솥에서 동료를 연성하고 합성해 출격시키세요. 여섯 동료와 함께 30개의 성문을 돌파하는 원정이 시작됩니다.',
+      'home.popbrew.alt': '마법의 솥을 젓는 꼬마 연금술사와 동료들',
+
       'home.album.genre': '이야기 퍼즐',
       'home.album.series': '그날의 조각들',
       'home.album.title': '엄마의 사진첩',
@@ -130,7 +134,6 @@
       'ma.name': '엄마의 사진첩',
       'ma.hook': '빛바랜 사진 한 장에 남은 엄마의 어린 시절',
       'ma.pitch': '1990년대 엄마의 어린 시절을 따라 사진첩을 펼치며 100가지 퍼즐과 추억을 찾아요',
-      'ma.soon': 'Google Play 출시 준비 중',
       'ma.about.title': '게임 소개',
       'ma.about.lead': '한 칸이 비어 있는 엄마의 오래된 사진첩을 함께 펼쳐 보세요. 1990년대 어느 여름날, 어린 시절의 엄마 ‘서연’과 친구들 ‘도윤’, ‘나래’가 사진기와 수첩을 들고 남긴 하루의 기록을 따라갑니다. 한국어, English, 日本語, 简体中文, 繁體中文을 지원합니다.',
       'ma.feat1.title': '열 장의 이야기, 백 개의 놀이',
@@ -228,7 +231,7 @@
 
       /* Home */
       'home.title': 'AgainWard Studio | Independent Game Studio in Seoul',
-      'home.desc': 'AgainWard Studio is an independent game developer in Seoul. Find TongTong Alchemy and Pieces of Those Days: Grandma’s Story on Google Play. Mom’s Photo Album is coming soon.',
+      'home.desc': 'AgainWard Studio is an independent game developer in Seoul. Find TongTong Alchemy, Popbrew: Cauldron March, and the Pieces of Those Days story puzzles Grandma’s Story and Mom’s Photo Album on Google Play.',
       'home.eyebrow': 'SEOUL INDEPENDENT GAME STUDIO',
       'home.headline': 'We craft games you always want to pick back up.',
       'home.chip.store': 'Google Play',
@@ -245,7 +248,11 @@
       'home.tt.alt': 'The little alchemist from TongTong Alchemy',
       'home.tt.gameplayAlt': 'Gameplay showing the alchemist’s orbs bouncing toward enemies',
 
-      'home.album.badge': 'Coming Soon',
+      'home.popbrew.genre': 'Strategy · Ally Merging',
+      'home.popbrew.title': 'Popbrew: Cauldron March',
+      'home.popbrew.desc': 'Brew allies in a magic cauldron, merge them, and send them into battle. Break through 30 gates with six kinds of allies.',
+      'home.popbrew.alt': 'The little alchemist stirring a magic cauldron, surrounded by allies',
+
       'home.album.genre': 'Story Puzzle',
       'home.album.series': 'Pieces of Those Days',
       'home.album.title': "Mom's Photo Album",
@@ -343,7 +350,6 @@
       'ma.name': "Mom's Photo Album",
       'ma.hook': "Mom's childhood preserved in a faded summer photograph",
       'ma.pitch': 'Follow Mom\'s childhood through 100 cozy story puzzles.',
-      'ma.soon': 'Coming Soon to Google Play',
       'ma.about.title': 'About the Game',
       'ma.about.lead': 'Open Mom’s old photo album—where the very last slot is still empty. Follow a warm summer day in the 1990s with young Mom (Seoyeon) and her friends Doyun and Narae as they capture photos, sketches, and little notes together. Supports 한국어, English, 日本語, 简体中文, and 繁體中文.',
       'ma.feat1.title': '10 Chapters, 100 Puzzles',
