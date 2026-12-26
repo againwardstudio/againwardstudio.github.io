@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <title>AgainWard Studio Icon</title>
+  <rect x="0" y="0" width="1000" height="1000" rx="230" fill="#173639"/>
+  <g transform="translate(500 500) scale(0.84) translate(-500 -522)" fill="#FFCE72">
+    <polygon id="piece-top" points="408.00,200.00 592.00,200.00 750.53,609.98 340.92,373.50"/>
+    <polygon id="piece-left" points="330.70,399.93 418.00,450.33 418.00,662.00 368.32,800.00 176.00,800.00"/>
+    <polygon id="piece-right" points="441.04,648.70 601.31,556.17 766.62,651.61 824.00,800.00 628.00,800.00"/>
+  </g>
+</svg>

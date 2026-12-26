@@ -137,19 +137,9 @@ summary:focus-visible {
   box-shadow: 0 4px 12px rgba(23, 54, 57, 0.16);
 }
 
-.sig {
-  display: inline-flex;
-  width: 22px;
-  height: 18px;
-  align-items: center;
-  transform: skew(-8deg);
-}
-
-.sig i {
-  width: 10px;
-  height: 16px;
-  background: currentColor;
-  clip-path: polygon(0 0, 100% 50%, 0 100%);
+.brand-mark svg {
+  width: 24px;
+  height: auto;
   display: block;
 }
 
